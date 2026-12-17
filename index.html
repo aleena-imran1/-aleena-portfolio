@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aleena Imran | Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f6f0e7;
+    color: #453629;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+header {
+    background: #e8dccb;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #453629;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 750px;
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #79583e;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    margin: 10px 10px 10px 0;
+    border-radius: 5px;
+}
+
+.card {
+    background: #fffaf3;
+    padding: 28px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px #d8cbbb;
+}
+
+.skills span {
+    display: inline-block;
+    background: #e8dccb;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+footer {
+    background: #e8dccb;
+    padding: 25px;
+    text-align: center;
+}
+
+.dark {
+    background: #29231f;
+    color: #f6f0e7;
+}
+
+.dark header,
+.dark footer {
+    background: #40352c;
+}
+
+.dark nav a {
+    color: white;
+}
+
+.dark .card {
+    background: #40352c;
+}
+
+.dark .skills span {
+    background: #594735;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Aleena Imran.</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="toggleTheme()">Dark Mode</button>
+</header>
+
+<section class="hero">
+    <p>WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hello, I'm Aleena Imran.</h1>
+
+    <p>
+        A business administration graduate and current student
+        at Pacific States University, passionate about business,
+        accounting, finance and technology.
+    </p>
+
+    <div>
+        <a href="#projects" class="button">Explore My Work</a>
+
+        <a href="resume.pdf" target="_blank" class="button">
+            View My Résumé
+        </a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am Aleena Imran, currently studying at Pacific States
+        University. I have completed my Associate of Arts in
+        Business Administration and Management from Moorpark College.
+    </p>
+
+    <p>
+        My interests include accounting, finance, business
+        management and programming. I enjoy learning new skills
+        and exploring how technology can improve everyday work.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>Pacific States University</h3>
+        <p>Currently Enrolled</p>
+    </div>
+
+    <div class="card">
+        <h3>Moorpark College</h3>
+        <p>Associate of Arts – Business Administration and Management</p>
+    </div>
+
+    <div class="card">
+        <h3>Cedar College</h3>
+        <p>A Levels – Accounting, Economics, Mathematics, Global Perspective and Research</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+
+        <p>
+            Designed and developed a personal portfolio using
+            HTML, CSS and JavaScript. The website introduces my
+            background, education, professional experience and skills.
+        </p>
+
+        <p>
+            Programming concepts: HTML structure, CSS styling,
+            JavaScript functions and conditional statements.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Introduction to Algorithms</h3>
+
+        <p>
+            Explored programming algorithms and problem-solving
+            concepts, including how instructions can be organized
+            to solve problems efficiently.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Professional Experience</h2>
+
+    <div class="card">
+        <h3>Assistant Manager – Memon Trading</h3>
+        <p>2022–2024 | Istanbul, Turkey</p>
+        <p>Supervised associates, coordinated departmental activities,
+        recruited employees and provided training.</p>
+    </div>
+
+    <div class="card">
+        <h3>Accountant – Al Mustafa Trading</h3>
+        <p>2019–2022 | Karachi, Pakistan</p>
+        <p>Prepared financial reports, analyzed accounting data
+        and documented financial transactions.</p>
+    </div>
+
+    <div class="card">
+        <h3>Teaching Experience</h3>
+        <p>Provided English and Mathematics tutoring and academic
+        support to students.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills & Expertise</h2>
+
+    <div class="skills">
+        <span>Accounting</span>
+        <span>Microsoft Excel</span>
+        <span>Microsoft Word</span>
+        <span>PowerPoint</span>
+        <span>Communication</span>
+        <span>Team Supervision</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Connect</h2>
+
+    <p>
+        Thank you for visiting my portfolio.
+        I would love to connect and explore new opportunities.
+    </p>
+
+    <p>Email: aleenaimran2024@gmail.com</p>
+
+    <a class="button"
+       href="https://www.instagram.com/aleenafatima_ai/"
+       target="_blank">
+       Visit My Instagram
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Aleena Imran | Personal Portfolio</p>
+</footer>
+
+<script>
+
+function toggleTheme() {
+
+    if (document.body.classList.contains("dark")) {
+        document.body.classList.remove("dark");
+    } else {
+        document.body.classList.add("dark");
+    }
+
+}
+
+</script>
+
+</body>
+</html>
